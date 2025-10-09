@@ -410,18 +410,18 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ### 💬 **Join Our Community**
 - **📞 Discord**: [Real-time chat and support](https://discord.gg/robotics-ai-trainer)
-- **💭 GitHub Discussions**: [Ideas, Q&A, and announcements](https://github.com/yourusername/advanced-robotics-ai-trainer/discussions)
-- **🐛 Issues**: [Bug reports and feature requests](https://github.com/yourusername/advanced-robotics-ai-trainer/issues)
+- **💭 GitHub Discussions**: [Ideas, Q&A, and announcements](https://github.com/KNikithaGoud/advanced-robotics-ai-trainer/discussions)
+- **🐛 Issues**: [Bug reports and feature requests](https://github.com/KNikithaGoud/advanced-robotics-ai-trainer/issues)
 - **📧 Email**: [support@robotics-ai-trainer.com](mailto:support@robotics-ai-trainer.com)
 
 ### 📈 **Project Statistics**
 <div align="center">
 
-![Commit Activity](https://img.shields.io/github/commit-activity/m/yourusername/advanced-robotics-ai-trainer)
-![Contributors](https://img.shields.io/github/contributors/yourusername/advanced-robotics-ai-trainer)
-![Last Commit](https://img.shields.io/github/last-commit/yourusername/advanced-robotics-ai-trainer)
-![Issues](https://img.shields.io/github/issues/yourusername/advanced-robotics-ai-trainer)
-![Pull Requests](https://img.shields.io/github/issues-pr/yourusername/advanced-robotics-ai-trainer)
+![Commit Activity](https://img.shields.io/github/commit-activity/m/KNikithaGoud/advanced-robotics-ai-trainer)
+![Contributors](https://img.shields.io/github/contributors/KNikithaGoud/advanced-robotics-ai-trainer)
+![Last Commit](https://img.shields.io/github/last-commit/KNikithaGoud/advanced-robotics-ai-trainer)
+![Issues](https://img.shields.io/github/issues/KNikithaGoud/advanced-robotics-ai-trainer)
+![Pull Requests](https://img.shields.io/github/issues-pr/KNikithaGoud/advanced-robotics-ai-trainer)
 
 </div>
 
@@ -461,9 +461,9 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 <div align="center">
 
 ### 👥 **Core Team**
-**Project Maintainer**: [Your Name](https://github.com/yourusername)  
-**Technical Lead**: [Technical Lead Name](https://github.com/techleadusername)  
-**Community Manager**: [Community Manager](mailto:community@robotics-ai-trainer.com)
+**Project Maintainer**: [k.NIKITHA GOUD](https://github.com/KNikithaGoud)  
+**Technical Lead**: [K.NIKIYHA GOUD](https://github.com/techleadusername)  
+**Community Manager**: [IT SOLUTIONS](mailto:community@robotics-ai-trainer.com)
 
 ### 🏢 **Professional Inquiries**
 - **🎓 Educational Partnerships**: [edu@robotics-ai-trainer.com](mailto:edu@robotics-ai-trainer.com)
@@ -472,10 +472,10 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - **📰 Media & Press**: [press@robotics-ai-trainer.com](mailto:press@robotics-ai-trainer.com)
 
 ### 🌟 **Follow Our Progress**
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/yourusername/advanced-robotics-ai-trainer)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white)](https://twitter.com/roboticsaitrainer)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/company/robotics-ai-trainer)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://youtube.com/@roboticsaitrainer)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/KNikithaGoud/advanced-robotics-ai-trainer)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https:///company/robotics-ai-trainer)
+
 
 </div>
 
